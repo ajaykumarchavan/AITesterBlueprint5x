@@ -1,5 +1,5 @@
 ---
-name: "test plan creator"
+name: "test-plan-creator"
 description: "Based on my template, which i am going to give him, it is going to create a test plan according to my company. smartbear.com"
 version: "1.0.0"
 author: "Ajaykumar"
