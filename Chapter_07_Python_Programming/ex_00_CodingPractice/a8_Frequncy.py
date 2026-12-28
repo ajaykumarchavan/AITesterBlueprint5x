@@ -1,3 +1,4 @@
+# Find and print the frequency of each element in an array.
 num=[5,5,3,3,3,1,2]
 
 num_count={}

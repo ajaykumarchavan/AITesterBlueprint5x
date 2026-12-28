@@ -1,12 +1,13 @@
-num=[10, 15, 8, 3]
+# Find and print the maximum element in an array of integers
+arr=[10, 15, 8, 3]
 
-#max_num = max(num)
+#max_num = max(arr)
 #print("Maximum number in the set is:", max_num)
 
-max_val= num[0]
+max_val= arr[0]
 
-for i in num:
-    if i>max_val:
-        max_val=i
+for num in arr:
+    if num>max_val:
+        max_val=num
 
 print("Maximum number in the set is:", max_val)
